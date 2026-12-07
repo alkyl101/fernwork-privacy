@@ -22,44 +22,68 @@
 <body>
 <main>
   <h1>Fernwork Privacy Policy</h1>
-  <p class="meta">Effective 7 December 2026 &middot; App: Fernwork (<code>com.alkyx.studyfocus</code>) &middot; Developer: Alkyx</p>
+  <p class="meta">Effective 7 December 2026 (updated for version 1.1) &middot; App: Fernwork (<code>com.alkyx.studyfocus</code>) &middot; Developer: Alkyx</p>
 
-  <p class="box"><strong>In short:</strong> Fernwork does not collect, transmit, sell or share any personal data. Everything you enter stays on your device.</p>
+  <p class="box"><strong>In short:</strong> Fernwork works fully offline and, unless you switch on the optional online features, nothing leaves your device. If you switch them on, only a nickname you choose, your daily focus minutes, the rooms you join and an encrypted backup that we cannot read are sent to our server. There are no ads, no analytics and no tracking, and we never sell or share data.</p>
 
   <h2>What Fernwork stores on your device</h2>
-  <p>To work, the app keeps the following on your phone only: your subjects and tasks, your completed focus sessions (start and end time, length and subject), and your settings (timer lengths, theme, daily goal and similar choices). This information is never sent to the developer or to anyone else.</p>
+  <p>To work, the app keeps the following on your phone: your subjects and tasks, your completed focus sessions (start and end time, length and subject), your exam date and name if you set one, and your settings (timer lengths, theme, daily goal, sound choice and similar). Without the online features this information is never sent to the developer or to anyone else.</p>
 
-  <h2>No collection, no tracking</h2>
+  <h2>Optional online features (off by default)</h2>
+  <p>In the Rooms tab you can choose to switch on study rooms, weekly leaderboards and encrypted cloud backup. Nothing is sent until you do. When they are on:</p>
   <ul>
-    <li>Fernwork has no accounts or sign-in.</li>
+    <li><strong>Anonymous account.</strong> Your phone creates a random key; the server stores only a scrambled (hashed) form of it, plus the nickname you choose. There is no email, phone number, password or real name.</li>
+    <li><strong>Rooms.</strong> The names of rooms you create, and which rooms you have joined. Other members of a room can see your nickname.</li>
+    <li><strong>Live status.</strong> While a timer runs, whether you are focusing or on a break and when it ends, so room members can see it. This is kept in memory only and is never written to disk.</li>
+    <li><strong>Focus minutes.</strong> The number of minutes you focused on each day, used for the 7-day room leaderboard. Subjects, tasks and session details are not sent.</li>
+    <li><strong>Encrypted backup</strong> (only if you tap Back up). Your data is encrypted on your phone (AES-256-GCM) with a recovery code that only you have. The server stores an unreadable file and cannot decrypt it. If you lose the recovery code, the backup cannot be recovered.</li>
+  </ul>
+  <p>All traffic uses HTTPS. The server runs on Amazon Lightsail in Mumbai, India, and is operated by the developer. It does not keep logs of IP addresses; IP addresses are used only briefly in memory to limit abuse.</p>
+
+  <h2>How long online data is kept</h2>
+  <ul>
+    <li>Live status: only while the timer runs (memory only).</li>
+    <li>Daily focus minutes: 56 days.</li>
+    <li>Accounts, nicknames and room memberships: until you delete them, or automatically after 180 days without use.</li>
+    <li>Encrypted backups: until you delete them, or automatically after 365 days without an update.</li>
+  </ul>
+
+  <h2>No collection beyond that, no tracking</h2>
+  <ul>
     <li>Fernwork contains no advertising and no analytics, crash-reporting or tracking software.</li>
-    <li>Fernwork does not request the internet permission and cannot connect to the internet.</li>
+    <li>Data is never sold, shared with third parties or used for advertising.</li>
     <li>Fernwork does not read your contacts, location, photos, microphone, camera or files.</li>
   </ul>
 
   <h2>Permissions the app uses</h2>
   <ul>
-    <li><strong>Notifications</strong>: to show the running timer and tell you when a session or break ends.</li>
-    <li><strong>Foreground service</strong>: to keep the timer running accurately while the app is in the background.</li>
-    <li><strong>Vibrate</strong>: for the optional vibration when a session ends.</li>
-    <li><strong>Wake lock</strong>: to keep the timer on schedule while the screen is off during a session.</li>
-    <li><strong>Do Not Disturb access</strong>: only if you turn on &ldquo;Do Not Disturb while focusing&rdquo;. Fernwork changes the setting during a focus session and restores your previous setting afterwards. It does not read your notifications.</li>
+    <li>Internet and network state: only used for the optional online features.</li>
+    <li>Notifications: to show the running timer and tell you when a session, break or daily goal is done.</li>
+    <li>Foreground service: to keep the timer running accurately while the app is in the background.</li>
+    <li>Vibrate: for the optional vibration when a session ends.</li>
+    <li>Wake lock: to keep the timer on schedule while the screen is off during a session.</li>
+    <li>Do Not Disturb access: only if you turn on &ldquo;Do Not Disturb while focusing&rdquo;. Fernwork changes the setting during a focus session and restores your previous setting afterwards. It does not read your notifications.</li>
+    <li>Google Play billing: included for a possible future optional upgrade. It is currently switched off and no purchases can be made.</li>
   </ul>
 
   <h2>Device backup</h2>
-  <p>If you have Android backup turned on, your device may back up Fernwork&rsquo;s local data to your own Google account, and restore it when you set up a new phone. This is a feature of Android that you control in your system settings. The developer does not receive that data.</p>
+  <p>If you have Android backup turned on, your device may back up Fernwork&rsquo;s local data to your own Google account, and restore it when you set up a new phone. This is a feature of Android that you control in your system settings. The developer does not receive that data. Your online account key is excluded from this backup.</p>
 
   <h2>Deleting your data</h2>
-  <p>You can remove all Fernwork data at any time by clearing the app&rsquo;s storage in Android Settings &rarr; Apps &rarr; Fernwork &rarr; Storage, or by uninstalling the app.</p>
+  <ul>
+    <li>Online data: in Fernwork, open Rooms &rarr; Switch off online features. This deletes your account, nickname, room memberships, focus minutes and backup from the server straight away. You can also delete just the backup from the same screen.</li>
+    <li>If you no longer have the app, email <a href="mailto:hello@alkyx.com">hello@alkyx.com</a> with your nickname and room code and we will delete the account; otherwise it is removed automatically after 180 days without use.</li>
+    <li>Local data: clear the app&rsquo;s storage in Android Settings &rarr; Apps &rarr; Fernwork &rarr; Storage, or uninstall the app.</li>
+  </ul>
 
   <h2>Children</h2>
-  <p>Because Fernwork collects no personal data from anyone, it does not knowingly collect information from children.</p>
+  <p>Fernwork is meant for users aged 13 and over. It does not ask for real names or contact details, and we do not knowingly collect personal information from children under 13.</p>
 
   <h2>Changes to this policy</h2>
-  <p>If this policy ever changes, the updated version will be posted at this address with a new effective date.</p>
+  <p>If this policy changes, the updated version will be posted at this address with a new effective date.</p>
 
   <h2>Contact</h2>
-  <p>Questions about this policy: <a href="mailto:hello@alkyx.com">hello@alkyx.com</a></p>
+  <p>Questions about this policy or your data: <a href="mailto:hello@alkyx.com">hello@alkyx.com</a></p>
 </main>
 </body>
 </html>
