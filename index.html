@@ -23,12 +23,15 @@
 <body>
 <main>
   <h1>Fernwork Privacy Policy</h1>
-  <p class="meta">Effective 7 December 2026 (updated for version 1.2.1) &middot; App: Fernwork (<code>com.alkyx.studyfocus</code>) &middot; Developer: Alkyx<br>Official address of this policy: <a href="https://fernwork.alkyx.com/privacy">https://fernwork.alkyx.com/privacy</a> (a copy is kept at alkyl101.github.io/fernwork-privacy so older links keep working)</p>
+  <p class="meta">Effective 7 December 2026 (updated for version 1.3.0) &middot; App: Fernwork (<code>com.alkyx.studyfocus</code>) &middot; Developer: Alkyx<br>Official address of this policy: <a href="https://fernwork.alkyx.com/privacy">https://fernwork.alkyx.com/privacy</a> (a copy is kept at alkyl101.github.io/fernwork-privacy so older links keep working)</p>
 
-  <p class="box"><strong>In short:</strong> Fernwork works fully offline and, unless you switch on the optional online features, nothing leaves your device. If you switch them on, only a nickname you choose, your daily focus minutes, the rooms you join and an encrypted backup that we cannot read are sent to our server. There are no ads, no analytics and no tracking, and we never sell or share data.</p>
+  <p class="box"><strong>In short:</strong> Fernwork works fully offline and, unless you switch on the optional online features, nothing leaves your device. If you switch them on, only a nickname you choose, your daily focus minutes, the rooms and study circles you join and an encrypted backup that we cannot read are sent to our server. There are no ads, no analytics and no tracking, and we never sell or share data.</p>
 
   <h2>What Fernwork stores on your device</h2>
-  <p>To work, the app keeps the following on your phone: your subjects and tasks, your completed focus sessions (start and end time, length and subject), your exam date and name if you set one, and your settings (timer lengths, theme, daily goal, sound choice and similar). Without the online features this information is never sent to the developer or to anyone else.</p>
+  <p>To work, the app keeps the following on your phone: your subjects and tasks, your focus sessions (start and end time, length, subject, linked task, timer mode and whether it was a completed Deep Focus session), your garden, levels, badges and streak freezes (all worked out on the phone from those sessions), your exam date and name if you set one, and your settings (timer lengths, theme, daily goal, sound choice, Deep Focus allowed-app list, reminder time and similar). Without the online features this information is never sent to the developer or to anyone else. The weekly recap image is made on your phone and is only shared if you choose an app to share it with.</p>
+
+  <h2>Deep Focus and Usage Access (optional, off by default)</h2>
+  <p>If you turn on Deep Focus, Android asks you to give Fernwork &ldquo;Usage access&rdquo; in system settings. During a Deep Focus session only, Fernwork uses it to see which app is in front, so it can remind you to come back if you open a distracting app and end the session if you stay away. This check happens entirely on your phone: the app names are not stored, not added to your history and never sent to the developer or anyone else. Fernwork does not use an Accessibility service and does not draw over other apps. You can turn Deep Focus off, or remove Usage access in Android Settings, at any time.</p>
 
   <h2>Optional online features (off by default)</h2>
   <p>In the Rooms tab you can choose to switch on study rooms, weekly leaderboards and encrypted cloud backup. Nothing is sent until you do. When they are on:</p>
@@ -36,8 +39,9 @@
     <li><strong>Anonymous account.</strong> Your phone creates a random key; the server stores only a scrambled (hashed) form of it, plus the nickname you choose. There is no email, phone number, password or real name.</li>
     <li><strong>Optional Google sign-in.</strong> If you choose &ldquo;Sign in with Google&rdquo;, Android asks Google for a signed sign-in token, which our server checks with Google&rsquo;s public keys. We keep only a scrambled (keyed hash) form of your Google account&rsquo;s anonymous ID, so you can use the same Fernwork account on another phone. We do not receive or store your email address, name or photo, and we do not keep the token. Signing out on a phone removes that phone&rsquo;s access only.</li>
     <li><strong>Rooms.</strong> The names of rooms you create, and which rooms you have joined. Other members of a room can see your nickname.</li>
+    <li><strong>Study circles.</strong> The names and weekly goals of circles you create, and which circles you have joined. Circles are joined only with an invite link or code; there are no friend lists and Fernwork never reads your contacts. Other members of a circle see your nickname and your focus minutes for the current week, and the circle&rsquo;s total for recent weeks.</li>
     <li><strong>Live status.</strong> While a timer runs, whether you are focusing or on a break and when it ends, so room members can see it. This is kept in memory only and is never written to disk.</li>
-    <li><strong>Focus minutes.</strong> The number of minutes you focused on each day, used for the 7-day room leaderboard. Subjects, tasks and session details are not sent.</li>
+    <li><strong>Focus minutes.</strong> The number of minutes you focused on each day, used for the 7-day room leaderboard and study circle totals. Only completed Deep Focus sessions are sent. Subjects, tasks, app usage and session details are not sent.</li>
     <li><strong>Encrypted backup</strong> (only if you tap Back up). Your data is encrypted on your phone (AES-256-GCM) with a recovery code that only you have. The server stores an unreadable file and cannot decrypt it. If you lose the recovery code, the backup cannot be recovered. If you are signed in with Google, you can also add a backup passphrase (at least 10 characters) so you can restore on a new phone. The passphrase also never leaves your phone; the server still stores only encrypted data that it cannot read.</li>
     <li><strong>Purchases</strong> (not available yet). If an optional Pro upgrade is offered in future and you buy it, the server stores the Google Play purchase token for that product to check the purchase with Google Play. Payment details are handled by Google Play and never reach us.</li>
   </ul>
@@ -47,7 +51,7 @@
   <ul>
     <li>Live status: only while the timer runs (memory only).</li>
     <li>Daily focus minutes: 56 days.</li>
-    <li>Accounts, nicknames, the Google sign-in link and room memberships: until you delete them, or automatically after 180 days without use.</li>
+    <li>Accounts, nicknames, the Google sign-in link, room and circle memberships: until you delete them, or automatically after 180 days without use.</li>
     <li>Encrypted backups: until you delete them, or automatically after 365 days without an update.</li>
   </ul>
 
@@ -61,10 +65,11 @@
   <h2>Permissions the app uses</h2>
   <ul>
     <li>Internet and network state: only used for the optional online features.</li>
-    <li>Notifications: to show the running timer and tell you when a session, break or daily goal is done.</li>
+    <li>Notifications: to show the running timer, tell you when a session, break or daily goal is done, ask you to come back during Deep Focus, and send optional break and study-time reminders.</li>
     <li>Foreground service: to keep the timer running accurately while the app is in the background.</li>
     <li>Vibrate: for the optional vibration when a session ends.</li>
     <li>Wake lock: to keep the timer on schedule while the screen is off during a session.</li>
+    <li>Usage access (PACKAGE_USAGE_STATS): only if you turn on Deep Focus, and only read during a Deep Focus session, on your phone. See &ldquo;Deep Focus and Usage Access&rdquo; above.</li>
     <li>Do Not Disturb access: only if you turn on &ldquo;Do Not Disturb while focusing&rdquo;. Fernwork changes the setting during a focus session and restores your previous setting afterwards. It does not read your notifications.</li>
     <li>Google Play billing: included for a possible future optional upgrade. It is currently switched off and no purchases can be made.</li>
   </ul>
@@ -74,7 +79,7 @@
 
   <h2>Deleting your data</h2>
   <ul>
-    <li>Online data: in Fernwork, open Rooms &rarr; <strong>Delete my account and online data</strong> (or Switch off online features). This deletes your account, nickname, Google sign-in link, room memberships, focus minutes, backups and any purchase record from the server straight away. You can also delete just the backup from the same screen.</li>
+    <li>Online data: in Fernwork, open Rooms &rarr; <strong>Delete my account and online data</strong> (or Switch off online features). This deletes your account, nickname, Google sign-in link, room and circle memberships, focus minutes, backups and any purchase record from the server straight away. You can also delete just the backup from the same screen.</li>
     <li>If you no longer have the app, see <a href="https://fernwork.alkyx.com/delete-account">fernwork.alkyx.com/delete-account</a> or email <a href="mailto:hello@alkyx.com">hello@alkyx.com</a> with your nickname and room code and we will delete the account within 30 days. Otherwise it is removed automatically after 180 days without use.</li>
     <li>Local data: clear the app&rsquo;s storage in Android Settings &rarr; Apps &rarr; Fernwork &rarr; Storage, or uninstall the app.</li>
   </ul>
